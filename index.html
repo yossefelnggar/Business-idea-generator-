@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>مولد أفكار المشاريع</title>
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial,sans-serif;
+}
+
+body{
+    background:linear-gradient(135deg,#0f172a,#1e293b);
+    min-height:100vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    color:white;
+}
+
+.container{
+    width:90%;
+    max-width:700px;
+    background:rgba(255,255,255,0.08);
+    backdrop-filter:blur(15px);
+    padding:30px;
+    border-radius:20px;
+    text-align:center;
+    box-shadow:0 0 30px rgba(0,0,0,.3);
+}
+
+h1{
+    margin-bottom:20px;
+}
+
+button{
+    border:none;
+    padding:15px 25px;
+    border-radius:10px;
+    font-size:18px;
+    cursor:pointer;
+    margin-top:20px;
+}
+
+.idea{
+    margin-top:25px;
+    padding:20px;
+    border-radius:15px;
+    background:rgba(255,255,255,.1);
+    font-size:20px;
+    min-height:100px;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+}
+</style>
+</head>
+
+<body>
+
+<div class="container">
+    <h1>🚀 مولد أفكار مشاريع مبتكرة</h1>
+
+    <button onclick="generateIdea()">
+        توليد فكرة جديدة
+    </button>
+
+    <div class="idea" id="idea">
+        اضغط على الزر لتوليد فكرة
+    </div>
+</div>
+
+<script>
+
+const ideas = [
+"منصة اجتماعية للمبرمجين مع نظام مسابقات عالمي.",
+"تطبيق يربط المزارعين مباشرة بالمطاعم.",
+"موقع لإنشاء فرق ستارت أب تلقائياً.",
+"منصة ذكاء اصطناعي لتقييم الأفكار الناشئة.",
+"شبكة اجتماعية للطلاب الجامعيين.",
+"سوق إلكتروني للخدمات المحلية في القرى.",
+"تطبيق يكتشف الفرص الاستثمارية الناشئة.",
+"منصة تعليمية تعتمد على التحديات والألعاب.",
+"موقع لتوظيف المبرمجين عن طريق اختبارات مباشرة.",
+"منصة لإدارة المجتمعات التقنية والهاكاثونات."
+];
+
+function generateIdea(){
+    const random =
+    ideas[Math.floor(Math.random()*ideas.length)];
+
+    document.getElementById("idea").innerHTML = random;
+}
+
+</script>
+
+</body>
+</html>
